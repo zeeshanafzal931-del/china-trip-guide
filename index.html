@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="My free China trip: full guide for creators">
 <meta property="og:description" content="How I got a free creator trip to China, and how you can apply: photos, steps, and an email builder with my referral.">
-<meta property="og:image" content="https://zeeshanafzal931-del.github.io/china-trip-guide/photos/hero.jpg">
+<meta property="og:image" content="https://zeeshanafzal931-del.github.io/china-trip-guide/photos/t3-watercar.jpg">
 <meta property="og:url" content="https://zeeshanafzal931-del.github.io/china-trip-guide/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +49,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .hero .pic{aspect-ratio:4/3;overflow:hidden;background:#08434c}
 .hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 .hero .txt{padding:26px max(5vw,16px) 34px}
-.chip{display:inline-block;background:rgba(255,255,255,.16);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500;margin-bottom:14px}
+.chip{display:block;font-size:15px;font-weight:600;color:#ffd75e;margin-bottom:12px}
 .hero h1{font-size:clamp(40px,6vw,66px)}
 .hero .sub{font-size:clamp(16px,1.7vw,19px);color:#e3f1f2;max-width:54ch;margin:14px 0 22px}
 .gate{margin:16px 0 0;font-size:15px;color:#e3f1f2;max-width:54ch}.gate a{color:#fff;font-weight:600}
@@ -60,7 +60,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .hl{display:flex;flex-wrap:wrap;gap:0 18px}
 .hl a{font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 @media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(80vh,700px)}.hero .pic{aspect-ratio:auto;order:2}.hero .txt{align-self:center;padding:48px max(3vw,28px) 48px max(5vw,28px)}}
-@media(max-width:560px){.hero .pic{aspect-ratio:3/2}.hero .txt{padding:22px max(5vw,16px) 30px}.chip{margin-bottom:10px}.hero .sub{margin:10px 0 18px}}
+@media(max-width:560px){.hero .pic{aspect-ratio:16/9}.hero .txt{padding:22px max(5vw,16px) 30px}.chip{margin-bottom:10px}.hero .sub{margin:10px 0 18px}}
 /* section links */
 .nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);scrollbar-width:none}
 .nav a{flex:none;padding:0 14px;border-radius:999px;background:var(--sand);text-decoration:none;font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
@@ -94,7 +94,7 @@ ul.ok li:before{content:"";position:absolute;left:2px;top:6px;width:16px;height:
 .steps{display:grid;gap:14px;margin-top:22px}
 .step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:rgba(255,255,255,.09);border-radius:16px;padding:18px}
 .step>i{font-style:normal;font-family:"Barlow Condensed","Avenir Next Condensed","Arial Narrow","Roboto Condensed","sans-serif-condensed",Impact,sans-serif;font-weight:800;font-size:42px;line-height:1;color:var(--sun)}
-.step p{margin:0}
+.step p{margin:0}.steps,.time{max-width:880px}
 .step .btns{margin-top:12px}
 .addr{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px 12px;max-width:100%;margin-top:12px;background:rgba(0,0,0,.22);border-radius:14px;padding:8px 8px 8px 14px;font-weight:600}
 .addr span{overflow-wrap:break-word}
@@ -179,19 +179,19 @@ footer{font-size:14px;color:var(--soft);padding:26px max(5vw,16px) 44px;max-widt
 footer p{margin:0 0 10px}
 footer a{display:inline-flex;align-items:center;min-height:44px}
 footer .links{display:flex;flex-wrap:wrap;gap:0 22px}
-@media(max-width:899px){.split,.two,.build,.follow,.faq,.about{grid-template-columns:minmax(0,1fr)}.side{order:-1}.side img{aspect-ratio:16/10}.acts,.social{grid-template-columns:minmax(0,1fr)}ol.rules{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.time{grid-template-columns:repeat(3,minmax(0,1fr))}.follow>img{max-width:440px;aspect-ratio:1}.ava{max-width:190px}}
-@media(max-width:560px){.time{grid-template-columns:repeat(2,minmax(0,1fr))}.stats b{font-size:28px}.stats a{padding:10px}}
+@media(max-width:899px){.split,.two,.build,.follow,.faq,.about{grid-template-columns:minmax(0,1fr)}.side img{aspect-ratio:16/10;object-position:50% 82%}.acts,.social{grid-template-columns:minmax(0,1fr)}ol.rules{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.time{grid-template-columns:repeat(3,minmax(0,1fr))}.follow>img{max-width:440px;aspect-ratio:1}.about{display:block}.ava{float:right;width:120px;margin:0 0 12px 16px;border-width:4px}}
+@media(max-width:560px){.time{grid-template-columns:minmax(0,1fr);gap:0}.time div{display:flex;align-items:baseline;gap:14px;border-top:1px solid rgba(255,255,255,.22);padding:9px 0}.time b{flex:none;width:64px}.stats b{font-size:28px}.stats a{padding:10px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.btn{transition:transform .15s}.btn:hover{transform:translateY(-1px)}}
 </style></head><body>
 
-<header class="top"><a class="me" href="#about"><img src="photos/portrait.jpg" width="600" height="600" alt=""><b>Dr. Zeshan Gondal</b></a><a class="btn sun small" href="#apply">How to apply</a></header>
+
 
 <main id="main">
 <section class="hero">
-<div class="pic"><img src="photos/hero.jpg" width="1320" height="879" alt="Dr. Zeshan Gondal in a red shirt posing with an opera performer in a red costume" fetchpriority="high"></div>
+<div class="pic"><img src="photos/t3-watercar.jpg" width="1080" height="719" alt="Dr. Zeshan Gondal waving from a red sports car floating on a lake lined with palm trees" fetchpriority="high"></div>
 <div class="txt">
 <span class="chip">Hosted trip · 9 to 15 December 2026</span>
-<h1>I got a free trip to China. Here's how you can apply.</h1>
+<h1>I got a free trip in China. Here's how you can apply.</h1>
 <p class="sub">Seven days on Hainan, China's tropical island. They invite creators from all over the world and cover your flights, hotel, meals and tickets. You make videos in return.</p>
 <div class="btns"><a class="btn sun" href="#builder">Write my application email</a><a class="btn line" href="#trip">See the trip</a></div>
 <p class="gate">This guide is for my followers. Not following yet? <a href="https://www.instagram.com/docgondal/">Follow @docgondal on Instagram</a></p>
@@ -202,16 +202,16 @@ footer .links{display:flex;flex-wrap:wrap;gap:0 22px}
 <nav class="nav" aria-label="Sections"><a href="#trip">The trip</a><a href="#who">Is it for you?</a><a href="#apply">How to apply</a><a href="#builder">Email builder</a><a href="#tips">Tips</a><a href="#faq">Questions</a><a href="#watch">Watch</a><a href="#about">About me</a></nav>
 
 <section class="band" id="trip"><div class="wrap">
-<div class="striphead"><div><h2>My trip, in photos</h2><p class="lead">From the day I landed to the last night. Swipe through.</p></div>
+<div class="striphead"><div><h2>My trip, in photos</h2><p class="lead">From the day I landed to fireworks night. Swipe through.</p></div>
 <div class="arrows"><button type="button" id="prev" aria-label="Previous photo">&larr;</button><button type="button" id="next" aria-label="Next photo">&rarr;</button></div></div>
 <div class="strip" id="strip" tabindex="0" role="region" aria-label="Trip photos. Use the arrow keys to move.">
 <figure><img src="photos/t1-arrival.jpg" width="1080" height="720" alt="Dr. Zeshan at the airport with his camera, tripod and luggage"><figcaption>Day one: just landed.</figcaption></figure>
 <figure><img src="photos/t-launch.jpg" width="1080" height="722" alt="Five creators holding signs in front of the programme's launch backdrop"><figcaption>Launch day, with creators from around the world.</figcaption></figure>
 <figure><img src="photos/t2-sign.jpg" width="1080" height="719" alt="Dr. Zeshan holding a sign that says See Hainan through my lens" loading="lazy"><figcaption>This stop: Hainan.</figcaption></figure>
 <figure><img src="photos/t-dancers.jpg" width="760" height="1291" alt="Creators in local costumes posing with dancers in silver headdresses" loading="lazy"><figcaption>With the dancers.</figcaption></figure>
-<figure><img src="photos/t3-watercar.jpg" width="1080" height="719" alt="Dr. Zeshan waving from a red sports car floating on a lake" loading="lazy"><figcaption>A sports car, on the water.</figcaption></figure>
+<figure><img src="photos/bamboo-dance.jpg" width="1082" height="720" alt="Dr. Zeshan and another creator in embroidered costumes stepping between bamboo poles with local dancers" loading="lazy"><figcaption>Joining the bamboo dance.</figcaption></figure>
 <figure><img src="photos/t5-craft.jpg" width="1080" height="720" alt="Dr. Zeshan in a traditional hat working a wooden tool with a local craftsman" loading="lazy"><figcaption>Learning a local craft.</figcaption></figure>
-<figure><img src="photos/t-surf.jpg" width="1080" height="720" alt="Two surfers carrying a board into the sea at sunset" loading="lazy"><figcaption>Surfing at sunset.</figcaption></figure>
+<figure><img src="photos/hero.jpg" width="1320" height="879" alt="Dr. Zeshan Gondal posing with an opera performer in a red costume" loading="lazy"><figcaption>With an opera performer.</figcaption></figure>
 <figure><img src="photos/t4-meteorite.jpg" width="1080" height="719" alt="Creators gathered around a large meteorite in a museum" loading="lazy"><figcaption>Up close with a meteorite.</figcaption></figure>
 <figure><img src="photos/t6-waterfall.jpg" width="1080" height="719" alt="A group of creators in front of a tall waterfall" loading="lazy"><figcaption>Waterfall day with some of the group.</figcaption></figure>
 <figure><img src="photos/t7-fireworks.jpg" width="1050" height="800" alt="The creator group at night under a shower of golden sparks" loading="lazy"><figcaption>Fireworks night with the group.</figcaption></figure>
@@ -219,25 +219,20 @@ footer .links{display:flex;flex-wrap:wrap;gap:0 22px}
 <p class="more">I'm posting the full trip over the coming weeks. <a href="#watch">Where to watch it</a></p>
 </div></section>
 
-<section class="band" style="background:var(--sand)"><div class="wrap figs">
-<div class="fig"><b>7</b><span>days and 6 nights on the island</span></div>
-<div class="fig"><b>~20</b><span>creators in each group, from different countries</span></div>
-<div class="fig"><b>0</b><span>fees. Flights, hotel, meals and tickets are covered</span></div>
-<div class="fig"><b>4+</b><span>travel videos you make during the trip</span></div>
-</div></section>
+
 
 <section class="band" id="who"><div class="wrap">
 <div class="split">
 <div>
 <h2>Is this for you?</h2>
-<p class="lead">They invite creators from all over the world to show Hainan to their audiences. This isn't an official list, but it's what I'd make sure of before applying:</p>
+<p class="lead">This isn't an official list. It's what I'd check before applying:</p>
 <ul class="ok">
 <li>You post your own videos regularly.</li>
 <li>You have a clear niche, like travel, food, culture or lifestyle.</li>
 <li>You can make the videos they ask for during the trip (see below).</li>
 <li>You have Instagram and TikTok accounts. The official form asks for both.</li>
 <li>You can travel at short notice. My offer came 8 days before the trip.</li>
-<li>You don't need a huge following. I had about 12K Instagram followers when I applied.</li>
+<li>You don't need lakhs of followers. I was selected with under 50K on every platform.</li>
 </ul>
 <p class="note"><b>Not a creator?</b> You can still follow the trip on my page. And if you'd rather study in China, that's what my team at <a href="https://firstlinersabroad.com/">FirstLiners</a> does.</p>
 </div>
@@ -256,7 +251,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:0 22px}
 <li>Short on-camera interviews and some documentary filming</li>
 </ul></div>
 </div>
-<p class="note"><b>Visas.</b> If you need a visa for China, ask the team what they need from you as soon as they offer you a place. Offers can come about a week before the trip, so don't leave it late.</p>
+<p class="note"><b>Visas.</b> If you need a visa for China, check the rules for your passport now, and tell the team as soon as they offer you a place. Offers can come about a week before the trip.</p>
 </div></section>
 
 <section class="band sea" id="apply"><div class="wrap">
@@ -264,8 +259,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:0 22px}
 <p class="lead">Here's the order I'd follow if I were applying today.</p>
 <div class="steps">
 <div class="step"><i>1</i><div><h3>Fill in the official form</h3><p>This puts you on their list for updates, content briefs and collaboration offers. Have your phone number, email, and Instagram and TikTok profile links ready. In the last box, "Tell Us About Yourself", start with my referral line:</p><div class="addr long"><span>I was referred by Dr. Zeshan Gondal (@docgondal, https://www.youtube.com/@ZeshanGondal), one of your 2026 International Tourism Promotion Ambassadors.</span><button class="btn sun small" type="button" data-copy="I was referred by Dr. Zeshan Gondal (@docgondal, https://www.youtube.com/@ZeshanGondal), one of your 2026 International Tourism Promotion Ambassadors.">Copy line</button></div><div class="btns"><a class="btn sun" href="https://my.feishu.cn/share/base/form/shrcngfNdXuM3RGXZitgRA9Lnzc">Open the official form</a></div></div></div>
-<div class="step"><i>2</i><div><h3>Email the programme team</h3><p>Keep it short and specific. The email builder below writes it for you.</p><div class="addr"><span>hainantravel0898<wbr>@gmail.com</span><button class="btn sun small" type="button" data-copy="hainantravel0898@gmail.com">Copy address</button></div></div></div>
-<div class="ref"><b>Always include my referral</b>Say that Dr. Zeshan Gondal (@docgondal), one of their 2026 ambassadors, referred you, and add my channel link: <a href="https://www.youtube.com/@ZeshanGondal">youtube.com/@ZeshanGondal</a>. The form line above and the email builder below both do this for you.</div>
+<div class="step"><i>2</i><div><h3>Email the programme team</h3><p>Keep it short and specific, and say that I referred you, with my YouTube link. The email builder below writes all of it for you.</p><div class="addr"><span>hainantravel0898<wbr>@gmail.com</span><button class="btn sun small" type="button" data-copy="hainantravel0898@gmail.com">Copy address</button></div></div></div>
 <div class="step"><i>3</i><div><h3>Follow up politely, twice at most</h3><p>No reply after 4 to 5 days? Reply in the same thread on a weekday, in two short lines. Still nothing a week later? Send one last short reply, then stop. I didn't need this: they replied the next day.</p></div></div>
 <div class="step"><i>4</i><div><h3>Reply quickly when they offer you a place</h3><p>Each group has about 20 creators, and the notice can be short. My offer came 8 days before the trip and I confirmed the next day. Check the dates and your visa, then confirm and fill in their travel form.</p></div></div>
 </div>
@@ -311,9 +305,9 @@ Best regards,
 <div class="btns"><button class="btn sun" type="button" id="copy-mail">Copy email</button><a class="btn line" id="mailto" href="mailto:hainantravel0898@gmail.com">Open in my email app</a></div>
 <div class="check" id="check"><h3>Your checklist <span id="ck-n">0 of 4 done</span></h3>
 <label><input type="checkbox" id="ck-form"> I filled in the official form, with your referral line in the last box</label>
-<label><input type="checkbox" id="ck-sent"> I emailed hainantravel0898@gmail.com</label>
+<label><input type="checkbox" id="ck-sent"> I emailed hainantravel0898<wbr>@gmail.com</label>
 <label><input type="checkbox" id="ck-same"> I sent it from the same email address I used on the form</label>
-<label><input type="checkbox" id="ck-dm"> I replied APPLIED to Zeshan on Instagram</label>
+<label><input type="checkbox" id="ck-dm"> I replied APPLIED to you on Instagram</label>
 <p style="margin:6px 0 0;font-size:14px;color:var(--soft)">Came here from my DM? Close this page and reply APPLIED in our chat. Came another way? <a href="https://ig.me/m/docgondal">Message me here</a>.</p>
 </div>
 </div>
@@ -343,10 +337,10 @@ Zeshan Gondal</div></details>
 <h2>Nine rules I follow myself</h2>
 <p class="lead">I use them when I pitch for brand deals and creator trips.</p>
 <ol class="rules">
-<li><div><b>Keep it short.</b> In Boomerang's study of about 40 million emails, 50 to 125 words got the most replies. The builder keeps yours to about 100.</div></li>
-<li><div><b>Name the place in your subject.</b> Keep it short. The builder writes one for you.</div></li>
-<li><div><b>Pitch one specific idea.</b> PitchBrand looked at 29,223 creator pitches to brands in 2026. A specific content idea got 63% more replies.</div></li>
-<li><div><b>Send your two best videos, not ten.</b> In the same data, a portfolio link got 44% more replies.</div></li>
+<li><div><b>Keep it short.</b> A few short paragraphs is plenty. Keep your idea to a sentence or two and the builder's email comes to about 100 words.</div></li>
+<li><div><b>Name the place in your subject.</b> The builder writes one for you.</div></li>
+<li><div><b>Pitch one specific idea.</b> Mine was a day in Haikou's old town, trying the local breakfast. Name a real place, person or moment.</div></li>
+<li><div><b>Send your two best videos, not ten.</b> I sent two, each with one line about what it shows.</div></li>
 <li><div><b>Make one clear ask:</b> "Could I join your next creator trip?"</div></li>
 <li><div><b>Send from the email you used on the form,</b> so the team can match your application.</div></li>
 <li><div><b>Have a one-page media kit ready:</b> photo, niche, numbers, audience countries and ages, and your three best videos.</div></li>
@@ -359,15 +353,15 @@ Zeshan Gondal</div></details>
 <h2>Questions you might have</h2>
 <div class="faq">
 <div><h3>Is it really free?</h3><p>Yes. It's a barter collaboration: the trip is covered and you make videos in return. No money changes hands either way.</p></div>
-<div><h3>Do I need a lot of followers?</h3><p>I don't think so. I had about 12K on Instagram when I applied. A clear niche, good videos and one specific idea count for a lot.</p></div>
-<div><h3>Can I apply from outside China?</h3><p>Yes. They invite creators from all over the world. If you need a visa for China, ask the team what they need from you, and start early.</p></div>
+<div><h3>Do I need a lot of followers?</h3><p>Not lakhs. When I applied I had about 45K on YouTube, 19.7K on TikTok and 12K on Instagram. I don't know if the team has a minimum.</p></div>
+<div><h3>Can I apply from outside China?</h3><p>Yes. The creators in my group came from different countries. If you need a visa for China, check the rules for your passport early.</p></div>
 <div><h3>Which language should my videos be in?</h3><p>I make mine in Urdu and English. If you're not sure about yours, ask the team in your email.</p></div>
 <div><h3>What about halal food?</h3><p>Tell the team about any food needs, like halal, as soon as you're selected.</p></div>
 <div><h3>When is the next trip?</h3><p>I don't know the dates yet. Fill in the form so the team has your details for the next group.</p></div>
 <div><h3>How do I know it's real?</h3><p>Use only the official form and email address on this page. The team never asked me for money. If anyone asks you to pay to apply or to join a trip, it isn't them, and it isn't me. Share passport details only after you've been selected, and only with the team that selected you.</p></div>
 <div><h3>Can you get me selected?</h3><p>No one can promise that. My referral tells the team you came through one of their ambassadors. They make the choice.</p></div>
 </div>
-<div class="ask"><p><b>Still have a question?</b> Ask it in the comments under my Reel, so everyone can see the answer.</p><a class="btn" href="https://www.instagram.com/docgondal/reels/">Ask under my Reel</a></div>
+<div class="ask"><p><b>Still have a question?</b> Message me on Instagram and I'll answer you there.</p><a class="btn" href="https://ig.me/m/docgondal">Message me</a></div>
 <p class="safe"><b>Stay safe:</b> on Instagram, I only message from @docgondal. Applying is free, and nobody needs to pay me or anyone else.</p>
 </div></section>
 
@@ -375,18 +369,14 @@ Zeshan Gondal</div></details>
 <img src="photos/parrots.jpg" width="1080" height="720" alt="Dr. Zeshan giving a thumbs up with parrots on his shoulders" loading="lazy">
 <div>
 <h2>Watch the rest of the trip</h2>
-<p class="lead">I'm posting the whole trip over the coming weeks. Watching it is the best way to see what the trip is really like before you apply.</p>
+<p class="lead">The videos are the best way to see what the trip is really like before you apply.</p>
 <div class="btns"><a class="btn sun" href="https://www.instagram.com/docgondal/reels/">Watch on Instagram</a><a class="btn line" href="https://www.youtube.com/@ZeshanGondal?sub_confirmation=1">Subscribe on YouTube</a></div>
 <div class="acts">
 <div class="act"><h3>Applied?</h3><p>Close this page and reply APPLIED in our Instagram chat, so I know.</p><a class="btn sun small" href="https://ig.me/m/docgondal">Open our chat</a></div>
 <div class="act"><h3>Selected?</h3><p>Tag @docgondal in your trip posts. I'd love to see them.</p></div>
 <div class="act"><h3>Know a creator?</h3><p>Send them my China Reel rather than this page, so they get the guide the same way you did.</p></div>
 </div>
-<div class="social">
-<a href="https://www.instagram.com/docgondal/"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#d6249f" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="#d6249f" stroke="none"/></svg><div>Instagram<span>@docgondal</span></div></a>
-<a href="https://www.youtube.com/@ZeshanGondal?sub_confirmation=1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#ff0000"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg><div>YouTube<span>@ZeshanGondal</span></div></a>
-<a href="https://www.tiktok.com/@docgondal"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M16.6 3c.3 2.3 1.7 3.9 4 4.1v3.1c-1.5.1-2.9-.4-4-1.1v6a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.2a3 3 0 1 0 2 2.8V3h3z"/></svg><div>TikTok<span>@docgondal</span></div></a>
-</div>
+
 <h3 style="margin-top:26px">Two of my videos to start with</h3>
 <ul class="vids">
 <li><a href="https://www.youtube.com/watch?v=JITnmtAbC-w"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#ff0000"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>I Returned to China After 3 Years</a></li>
@@ -405,7 +395,7 @@ Zeshan Gondal</div></details>
 <a href="https://www.tiktok.com/@docgondal"><b>19.7K</b><span>on TikTok</span></a>
 <a href="https://www.instagram.com/docgondal/"><b>12K</b><span>on Instagram</span></a>
 </div>
-<div class="brand"><h3>Brands and tourism boards</h3><p>My audience is young Pakistanis, at home, in China and around the world. 97% of my YouTube viewers are 18 to 34. Want to work together? Send me a message.</p><div class="btns"><a class="btn small" href="https://ig.me/m/docgondal">Message me on Instagram</a><a class="btn line small" href="https://wa.me/923436058898">WhatsApp +92 343 6058898</a></div></div>
+<div class="brand"><h3>Brands and tourism boards</h3><p>Most of my audience is young and Pakistani: 64% of my YouTube views come from Pakistan, and 97% of my YouTube viewers are 18 to 34. Want to work together? Send me a message.</p><div class="btns"><a class="btn small" href="https://ig.me/m/docgondal">Message me on Instagram</a><a class="btn line small" href="https://wa.me/923436058898">WhatsApp +92 343 6058898</a></div></div>
 </div>
 </div></section>
 
@@ -457,7 +447,7 @@ const render=()=>{
   $('#subj').textContent=subj();
   $('#mailto').href='mailto:'+TO+'?subject='+encodeURIComponent(subj())+'&body='+encodeURIComponent(body());
   const n=left();
-  status.textContent=n?(n===1?'1 box is still empty.':n+' boxes are still empty.'):'All filled in. Copy it and send it.';
+  const msg=n?(n===1?'1 box is still empty.':n+' boxes are still empty.'):'All filled in. Copy it and send it.';if(status.textContent!==msg)status.textContent=msg;
   try{const o={};K.forEach(k=>o[k]=field(k).value);localStorage.setItem(SAVE,JSON.stringify(o))}catch(e){}
 };
 const stopIfEmpty=()=>{const k=K.find(k=>!val(k));if(!k)return false;const n=left();status.textContent=(n===1?'1 box is still empty. Fill it in first':n+' boxes are still empty. Fill them in first')+", so your email doesn't go out with [brackets] in it.";field(k).focus();return true};
